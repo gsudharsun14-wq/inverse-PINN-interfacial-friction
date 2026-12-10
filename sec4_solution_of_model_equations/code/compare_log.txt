@@ -1,0 +1,20 @@
+                                quantity                    value
+                                   tests                      498
+                          nodes compared                   133221
+                  nodes not solved by NR                        0
+        NR wall time [min] (2 processes)                 2.966081
+forward PINN wall time [min] (2 threads)               124.687984
+                                 windows                     4419
+                        nodes per window                       32
+                      network per window 2 x 16 tanh, 404 weights
+                            march rounds                       13
+    NR average-HTC MAE vs experiment [%]                18.051768
+  PINN average-HTC MAE vs experiment [%]                18.051763
+   PINN mean squared normalised residual                 0.000001
+         PINN median |R| (all equations)                 0.000019
+variable  median_abs_rel_diff_percent  p95_abs_rel_diff_percent  max_abs_rel_diff_percent  mean_rel_diff_percent
+   delta                        0.000                     0.007                     0.321                    0.0
+      ui                        0.001                     0.039                     1.893                    0.0
+    taui                        0.001                     0.052                     1.756                   -0.0
+    dpdz                        0.003                     0.107                    11.110                    0.0
+       h                        0.000                     0.020                     0.994                   -0.0

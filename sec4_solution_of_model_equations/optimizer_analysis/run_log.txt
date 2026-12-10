@@ -1,0 +1,32 @@
+device = cpu, threads = 2
+            tests  nodes
+Experiment              
+ISS             6   1773
+total: 6 tests, 1,773 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e: a = 0.079, b = -0.2500, d = 0.0000, e = 0.0000
+58 windows of 32 nodes or fewer (12 along the longest test)
+Adam lr 0.001: median window loss after 500 stage-1 iterations 5.14e-01
+Adam lr 0.003: median window loss after 500 stage-1 iterations 2.58e-01
+Adam lr 0.01: median window loss after 500 stage-1 iterations 1.38e-01
+Adam learning rate: 0.01 (best of the sweep)
+LM: median final window loss 5.69e-09, max 5.15e-01, 1.1 min
+Adam: median final window loss 4.86e-05, max 1.88e+08, 6.9 min
+Adam + L-BFGS: median final window loss 7.84e-07, max 1.86e+08, 13.3 min
+                                           0              1               2
+optimizer                                 LM           Adam   Adam + L-BFGS
+windows                                   58             58              58
+median_final_loss                        0.0            0.0             0.0
+p90_final_loss                           0.0         0.0034             0.0
+max_final_loss                        0.5153  187859813.465  186082548.5225
+windows_below_1e_7_percent           72.4138            0.0             0.0
+windows_below_1e_4_percent           96.5517        58.6207         96.5517
+median_rel_diff_vs_NR_delta_percent   0.0002           0.04             NaN
+median_rel_diff_vs_NR_ui_percent      0.0009         0.1285             NaN
+median_rel_diff_vs_NR_taui_percent     0.001         0.1665             NaN
+median_rel_diff_vs_NR_dpdz_percent    0.0021         0.2246             NaN
+p95_rel_diff_vs_NR_delta_percent      0.0752       118.0915             NaN
+p95_rel_diff_vs_NR_ui_percent         0.1625        75.6873             NaN
+p95_rel_diff_vs_NR_taui_percent       0.2459        59.3149             NaN
+p95_rel_diff_vs_NR_dpdz_percent          0.7        57.8215             NaN
+iterations                               240          10000            6025
+wall_minutes                          1.0779         6.8699           13.28

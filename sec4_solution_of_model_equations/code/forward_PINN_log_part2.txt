@@ -1,0 +1,13 @@
+device = cpu, threads = 2
+            tests   nodes
+Experiment               
+ISS           498  133221
+total: 498 tests, 133,221 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e: a = 0.079, b = -0.2500, d = 0.0000, e = 0.0000
+4,419 windows of 32 nodes or fewer (13 along the longest test)
+22 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 1,785,276 in all windows)
+Part A resumed after round 12
+  round 13/13: 56 windows, loss median 2.4e-08, max 1.9e-05, retried 41  (99 s)
+epoch  13 (Part A, after round 13): L_eq 1.61e-05  L_data 0.33506  avg-HTC MAE 18.07 %  [120.4 min]
+Part A: 4,419 windows from random outputs; final loss median 4.5e-09, 90th percentile 1.1e-06, max 2.6e-02
+forward PINN: 4,419 windows, 133,221 nodes, 120.4 min (this session 1.9 min); mean squared residual 1.61e-05  -> code/forward_PINN_solution.pkl

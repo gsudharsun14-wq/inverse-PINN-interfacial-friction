@@ -1,0 +1,4 @@
+truth: Newton-Raphson on 83 tests (33 s); tests not fully solved: []
+synthetic truth: 83 tests, 22,307 nodes
+Part A at the start constants: 17.7 min
+saved FIG_synthetic_data.png

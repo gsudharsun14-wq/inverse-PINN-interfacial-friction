@@ -1,0 +1,40 @@
+device = cpu, threads = 2
+            tests  nodes
+Experiment              
+ISS            83  22307
+total: 83 tests, 22,307 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e: a = 0.0007637, b = 1.0294, d = 0.7075, e = 2.7322
+738 windows of 32 nodes or fewer (13 along the longest test)
+13 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 298,152 in all windows)
+epoch   0 (Part A, after round 0): L_eq 7.50e+03  L_data 0.19178  avg-HTC MAE 7.89 %  [0.0 min]
+  round  1/13: 83 windows, loss median 1.5e-08, max 3.3e-03, retried 51  (116 s)
+epoch   1 (Part A, after round 1): L_eq 4.31e+03  L_data 0.21863  avg-HTC MAE 10.61 %  [1.9 min]
+  round  2/13: 81 windows, loss median 1.1e-09, max 2.9e-06, retried 4  (84 s)
+epoch   2 (Part A, after round 2): L_eq 3.91e+03  L_data 0.23383  avg-HTC MAE 13.03 %  [3.3 min]
+  round  3/13: 75 windows, loss median 2.1e-09, max 8.8e-06, retried 15  (74 s)
+epoch   3 (Part A, after round 3): L_eq 3.82e+03  L_data 0.22844  avg-HTC MAE 13.39 %  [4.6 min]
+  round  4/13: 74 windows, loss median 2.5e-09, max 8.1e-07, retried 8  (72 s)
+epoch   4 (Part A, after round 4): L_eq 3.73e+03  L_data 0.21751  avg-HTC MAE 13.72 %  [5.8 min]
+  round  5/13: 70 windows, loss median 3.1e-09, max 1.5e-05, retried 15  (75 s)
+epoch   5 (Part A, after round 5): L_eq 2.64e+03  L_data 0.20947  avg-HTC MAE 14.36 %  [7.0 min]
+  round  6/13: 67 windows, loss median 4.3e-09, max 1.7e-05, retried 14  (72 s)
+epoch   6 (Part A, after round 6): L_eq 1.44e+03  L_data 0.20039  avg-HTC MAE 14.93 %  [8.3 min]
+  round  7/13: 62 windows, loss median 6.1e-09, max 1.4e-05, retried 24  (86 s)
+epoch   7 (Part A, after round 7): L_eq 1.38e+03  L_data 0.19438  avg-HTC MAE 15.38 %  [9.7 min]
+  round  8/13: 58 windows, loss median 8.6e-09, max 2.3e-05, retried 18  (67 s)
+epoch   8 (Part A, after round 8): L_eq 1.25e+03  L_data 0.18862  avg-HTC MAE 16.18 %  [10.8 min]
+  round  9/13: 50 windows, loss median 8.7e-09, max 1.9e-05, retried 11  (47 s)
+epoch   9 (Part A, after round 9): L_eq 1.12e+03  L_data 0.18313  avg-HTC MAE 16.39 %  [11.6 min]
+  round 10/13: 44 windows, loss median 1.1e-08, max 1.8e-05, retried 18  (52 s)
+epoch  10 (Part A, after round 10): L_eq 6.23e+02  L_data 0.17870  avg-HTC MAE 16.52 %  [12.5 min]
+  round 11/13: 35 windows, loss median 1.6e-08, max 1.9e-05, retried 16  (44 s)
+epoch  11 (Part A, after round 11): L_eq 2.88e+02  L_data 0.17716  avg-HTC MAE 16.76 %  [13.3 min]
+  round 12/13: 27 windows, loss median 1.5e-08, max 2.1e-05, retried 9  (33 s)
+epoch  12 (Part A, after round 12): L_eq 2.10e+01  L_data 0.17515  avg-HTC MAE 17.00 %  [13.8 min]
+  round 13/13: 12 windows, loss median 2.3e-08, max 1.7e-05, retried 4  (15 s)
+epoch  13 (Part A, after round 13): L_eq 7.24e-06  L_data 0.17594  avg-HTC MAE 17.12 %  [14.1 min]
+Part A: 738 windows from random outputs; final loss median 5.0e-09, 90th percentile 8.8e-08, max 3.3e-03
+epoch  14 (Part B): L_eq 7.24e-06  L_data 0.17594  avg-HTC MAE 17.12 %  a=0.00076369 b=1.0294 d=0.7075 e=2.7322  mu_p=1e-03 tests stepped 0%  [14.1 min]
+
+learned:  f_i = 0.000763693 Re_c^1.02940 Re_f^0.70747 beta^2.73220   (total training 14.1 min)
+Part A saved to /tmp/claude-0/-home-claude/8bc76755-785c-5b8e-b99e-a54165146b5b/scratchpad/synth/data/fresh/partA_fresh.pt (14.1 min)

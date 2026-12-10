@@ -1,0 +1,7 @@
+LM            : a=0.07732 b=-0.2477 d=0.0001 e=0.0007  (6 min)
+Adam          : a=0.0008285 b=1.0172 d=0.6997 e=2.7122  (63 min)
+Adam + L-BFGS : a=0.0007831 b=1.0263 d=0.7051 e=2.7274  (7 min)
+    optimizer      a       b      d      e  a_rel_err_percent  b_err  d_err  e_err  fi_median_abs_err_percent  final_loss  final_L_eq  final_L_data  final_PINN_avg_HTC_MAE_percent  NR_local_HTC_vs_truth_percent  NR_avg_HTC_vs_truth_percent  iterations  wall_minutes          stopped
+           LM 0.0773 -0.2477 0.0001 0.0007            -2.1316 0.0023 0.0001 0.0007                     0.1090      0.0061         0.0        0.0002                          0.0143                         0.0201                       0.0143          98        6.3623                 
+         Adam 0.0008  1.0172 0.6997 2.7122           -98.9513 1.2672 0.6997 2.7122                    44.9843      0.1833         0.0        0.1740                         16.9300                        12.5949                      16.9335        2490       62.9000                 
+Adam + L-BFGS 0.0008  1.0263 0.7051 2.7274           -99.0087 1.2763 0.7051 2.7274                    45.2300      0.1823         0.0        0.1754                         17.0693                        12.6642                      17.0733        1091       26.9336 L-BFGS stagnated

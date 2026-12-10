@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and the archived version."
+title: "Code and data for: Identifying interfacial friction in condensation from local heat transfer experimental data using inverse PINNs"
+authors:
+  - family-names: Govindaraj
+    given-names: Sudharsun
+  - family-names: Barghi Golezani
+    given-names: Farshad
+  - family-names: Khodakarami
+    given-names: Siavash
+  - family-names: Kharangate
+    given-names: Chirag R.
+doi: 10.5281/zenodo.25023661
+license: MIT
+repository-code: "https://github.com/gsudharsun14-wq/inverse-PINN-interfacial-friction"
+date-released: 2026-12-10
+version: "1.0"
