@@ -1,0 +1,16 @@
+device = cpu, threads = 2
+            tests   nodes
+Experiment               
+ISS           498  133221
+total: 498 tests, 133,221 nodes, local h_exp > 0 at 100.0 % of them
+initial power-law part: a = 0.0007637, b = 1.0294, d = 0.7075, e = 2.7322;  f_i network: 2 x 8 tanh, 112 weights (output layer 0)
+4,419 windows of 32 nodes or fewer (13 along the longest test)
+22 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 1,785,276 in all windows)
+epoch   0 (Part A): L_eq nan  L_data nan  avg-HTC MAE nan %
+Part A: 1 windows from random outputs; final loss median 0.0e+00, 90th percentile 0.0e+00, max 0.0e+00
+Part B resumed after epoch 150
+
+learned f_i network saved to NN_fi_model.json; its power-law part: a = 0.000743746, b = 1.0813, d = 0.6411, e = 2.7619   (total training 93.6 min)
+Newton-Raphson with the network f_i: 498 tests (272 s)
+average-HTC MAE: NR + Shah & London 18.05 %,  PINN (network f_i) 7.30 %,  NR + network f_i 7.34 %  (498 of 498 tests solved by NR)
+power-law reference (NR + learned a, b, d, e): 9.56 % on all 498 tests

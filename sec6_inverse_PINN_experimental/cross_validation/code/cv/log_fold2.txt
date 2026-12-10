@@ -1,0 +1,130 @@
+device = cpu, threads = 1
+            tests   nodes
+Experiment               
+ISS           399  106872
+total: 399 tests, 106,872 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e (Shah & London): a = 0.079, b = -0.2500, d = 0.0000, e = 0.0000
+3,547 windows of 32 nodes or fewer (13 along the longest test)
+21 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 1,432,988 in all windows)
+epoch   0 (Part A): L_eq nan  L_data nan  avg-HTC MAE nan %
+Part A: 1 windows from random outputs; final loss median 0.0e+00, 90th percentile 0.0e+00, max 0.0e+00
+epoch   1 (Part B): L_eq 6.26e-07  L_data 0.29403  avg-HTC MAE 16.94 %  a=0.078049 b=-0.2433 d=0.0015 e=0.0135  mu_p=5e-04 tests stepped 100%  [4.7 min]
+epoch   2 (Part B): L_eq 6.91e-07  L_data 0.29084  avg-HTC MAE 16.86 %  a=0.07637 b=-0.2327 d=0.0036 e=0.0337  mu_p=3e-04 tests stepped 100%  [7.3 min]
+epoch   3 (Part B): L_eq 8.36e-07  L_data 0.28580  avg-HTC MAE 16.74 %  a=0.073079 b=-0.2148 d=0.0071 e=0.0666  mu_p=1e-04 tests stepped 100%  [9.9 min]
+epoch   4 (Part B): L_eq 1.20e-06  L_data 0.27814  avg-HTC MAE 16.55 %  a=0.067084 b=-0.1852 d=0.0128 e=0.1184  mu_p=6e-05 tests stepped 100%  [12.4 min]
+epoch   5 (Part B): L_eq 2.17e-06  L_data 0.26724  avg-HTC MAE 16.27 %  a=0.057384 b=-0.1384 d=0.0219 e=0.1965  mu_p=3e-05 tests stepped 100%  [15.0 min]
+epoch   6 (Part B): L_eq 1.94e-06  L_data 0.26346  avg-HTC MAE 16.17 %  a=0.053614 b=-0.1205 d=0.0256 e=0.2251  mu_p=6e-05 tests stepped 100%  [18.2 min]
+epoch   7 (Part B): L_eq 2.10e-06  L_data 0.25747  avg-HTC MAE 16.00 %  a=0.047414 b=-0.0904 d=0.0321 e=0.2718  mu_p=1e-04 tests stepped 100%  [21.4 min]
+epoch   8 (Part B): L_eq 3.11e-06  L_data 0.24881  avg-HTC MAE 15.75 %  a=0.038381 b=-0.0432 d=0.0430 e=0.3427  mu_p=3e-04 tests stepped 100%  [24.6 min]
+epoch   9 (Part B): L_eq 3.11e-06  L_data 0.24881  avg-HTC MAE 15.75 %  a=0.038381 b=-0.0432 d=0.0430 e=0.3427  mu_p=3e-03 tests stepped 0% (rejected)  [28.0 min]
+epoch  10 (Part B): L_eq 3.65e-06  L_data 0.24131  avg-HTC MAE 15.53 %  a=0.031605 b=0.0001 d=0.0537 e=0.4084  mu_p=5e-03 tests stepped 100%  [31.0 min]
+epoch  11 (Part B): L_eq 3.65e-06  L_data 0.24131  avg-HTC MAE 15.53 %  a=0.031605 b=0.0001 d=0.0537 e=0.4084  mu_p=5e-02 tests stepped 0% (rejected)  [34.3 min]
+epoch  12 (Part B): L_eq 3.59e-06  L_data 0.23498  avg-HTC MAE 15.35 %  a=0.028435 b=0.0339 d=0.0610 e=0.4677  mu_p=1e-01 tests stepped 100%  [37.6 min]
+epoch  13 (Part B): L_eq 4.38e-06  L_data 0.22717  avg-HTC MAE 15.12 %  a=0.025526 b=0.0755 d=0.0705 e=0.5456  mu_p=2e-01 tests stepped 100%  [40.8 min]
+epoch  14 (Part B): L_eq 5.51e-06  L_data 0.21894  avg-HTC MAE 14.87 %  a=0.023695 b=0.1181 d=0.0813 e=0.6346  mu_p=4e-01 tests stepped 100%  [44.2 min]
+epoch  15 (Part B): L_eq 5.87e-06  L_data 0.21158  avg-HTC MAE 14.64 %  a=0.023376 b=0.1534 d=0.0927 e=0.7212  mu_p=8e-01 tests stepped 100%  [47.6 min]
+epoch  16 (Part B): L_eq 5.13e-06  L_data 0.20593  avg-HTC MAE 14.44 %  a=0.024426 b=0.1765 d=0.1034 e=0.7929  mu_p=2e+00 tests stepped 100%  [50.7 min]
+epoch  17 (Part B): L_eq 3.89e-06  L_data 0.20209  avg-HTC MAE 14.29 %  a=0.026208 b=0.1886 d=0.1120 e=0.8443  mu_p=3e+00 tests stepped 100%  [54.0 min]
+epoch  18 (Part B): L_eq 3.55e-06  L_data 0.19281  avg-HTC MAE 13.93 %  a=0.034029 b=0.2101 d=0.1360 e=0.9750  mu_p=2e+00 tests stepped 100%  [56.6 min]
+epoch  19 (Part B): L_eq 3.09e-06  L_data 0.18946  avg-HTC MAE 13.78 %  a=0.035477 b=0.2259 d=0.1472 e=1.0317  mu_p=3e+00 tests stepped 100%  [59.9 min]
+epoch  20 (Part B): L_eq 2.36e-06  L_data 0.18746  avg-HTC MAE 13.69 %  a=0.037467 b=0.2331 d=0.1540 e=1.0668  mu_p=6e+00 tests stepped 100%  [63.3 min]
+epoch  21 (Part B): L_eq 1.28e-06  L_data 0.18297  avg-HTC MAE 13.49 %  a=0.044398 b=0.2457 d=0.1691 e=1.1479  mu_p=3e+00 tests stepped 100%  [66.2 min]
+epoch  22 (Part B): L_eq 1.22e-06  L_data 0.18126  avg-HTC MAE 13.40 %  a=0.046846 b=0.2539 d=0.1760 e=1.1851  mu_p=6e+00 tests stepped 100%  [69.5 min]
+epoch  23 (Part B): L_eq 1.40e-06  L_data 0.17753  avg-HTC MAE 13.20 %  a=0.055075 b=0.2685 d=0.1913 e=1.2686  mu_p=3e+00 tests stepped 100%  [72.0 min]
+epoch  24 (Part B): L_eq 1.34e-06  L_data 0.17601  avg-HTC MAE 13.11 %  a=0.057812 b=0.2772 d=0.1984 e=1.3059  mu_p=6e+00 tests stepped 100%  [75.1 min]
+epoch  25 (Part B): L_eq 1.51e-06  L_data 0.17280  avg-HTC MAE 12.92 %  a=0.066705 b=0.2928 d=0.2139 e=1.3878  mu_p=3e+00 tests stepped 100%  [77.8 min]
+epoch  26 (Part B): L_eq 1.42e-06  L_data 0.17145  avg-HTC MAE 12.83 %  a=0.069343 b=0.3016 d=0.2210 e=1.4234  mu_p=6e+00 tests stepped 100%  [81.1 min]
+epoch  27 (Part B): L_eq 1.52e-06  L_data 0.16863  avg-HTC MAE 12.64 %  a=0.07794 b=0.3173 d=0.2367 e=1.5004  mu_p=3e+00 tests stepped 100%  [83.8 min]
+epoch  28 (Part B): L_eq 1.43e-06  L_data 0.16742  avg-HTC MAE 12.56 %  a=0.080164 b=0.3257 d=0.2439 e=1.5332  mu_p=6e+00 tests stepped 100%  [87.2 min]
+epoch  29 (Part B): L_eq 1.47e-06  L_data 0.16486  avg-HTC MAE 12.36 %  a=0.087821 b=0.3408 d=0.2596 e=1.6038  mu_p=3e+00 tests stepped 100%  [89.9 min]
+epoch  30 (Part B): L_eq 1.38e-06  L_data 0.16378  avg-HTC MAE 12.28 %  a=0.089496 b=0.3487 d=0.2668 e=1.6336  mu_p=6e+00 tests stepped 100%  [93.2 min]
+epoch  31 (Part B): L_eq 1.39e-06  L_data 0.16149  avg-HTC MAE 12.08 %  a=0.096022 b=0.3626 d=0.2825 e=1.6976  mu_p=3e+00 tests stepped 100%  [96.0 min]
+epoch  32 (Part B): L_eq 1.30e-06  L_data 0.16047  avg-HTC MAE 12.00 %  a=0.097166 b=0.3698 d=0.2895 e=1.7244  mu_p=6e+00 tests stepped 100%  [99.2 min]
+epoch  33 (Part B): L_eq 1.30e-06  L_data 0.15832  avg-HTC MAE 11.81 %  a=0.10255 b=0.3822 d=0.3050 e=1.7818  mu_p=3e+00 tests stepped 100%  [101.9 min]
+epoch  34 (Part B): L_eq 1.23e-06  L_data 0.15741  avg-HTC MAE 11.72 %  a=0.10321 b=0.3886 d=0.3118 e=1.8057  mu_p=6e+00 tests stepped 100%  [105.2 min]
+epoch  35 (Part B): L_eq 1.21e-06  L_data 0.15546  avg-HTC MAE 11.54 %  a=0.10756 b=0.3995 d=0.3269 e=1.8568  mu_p=3e+00 tests stepped 100%  [107.9 min]
+device = cpu, threads = 1
+            tests   nodes
+Experiment               
+ISS           399  106872
+total: 399 tests, 106,872 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e (Shah & London): a = 0.079, b = -0.2500, d = 0.0000, e = 0.0000
+3,547 windows of 32 nodes or fewer (13 along the longest test)
+21 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 1,432,988 in all windows)
+epoch   0 (Part A): L_eq nan  L_data nan  avg-HTC MAE nan %
+Part A: 1 windows from random outputs; final loss median 0.0e+00, 90th percentile 0.0e+00, max 0.0e+00
+Part B resumed after epoch 35
+epoch  36 (Part B): L_eq 1.15e-06  L_data 0.15461  avg-HTC MAE 11.46 %  a=0.10781 b=0.4051 d=0.3334 e=1.8778  mu_p=6e+00 tests stepped 100%  [111.7 min]
+epoch  37 (Part B): L_eq 1.14e-06  L_data 0.15279  avg-HTC MAE 11.28 %  a=0.11124 b=0.4143 d=0.3480 e=1.9228  mu_p=3e+00 tests stepped 100%  [114.3 min]
+epoch  38 (Part B): L_eq 1.09e-06  L_data 0.15203  avg-HTC MAE 11.20 %  a=0.11115 b=0.4192 d=0.3542 e=1.9412  mu_p=6e+00 tests stepped 100%  [117.6 min]
+epoch  39 (Part B): L_eq 1.07e-06  L_data 0.15042  avg-HTC MAE 11.03 %  a=0.11378 b=0.4268 d=0.3680 e=1.9804  mu_p=3e+00 tests stepped 100%  [120.2 min]
+epoch  40 (Part B): L_eq 1.04e-06  L_data 0.14973  avg-HTC MAE 10.96 %  a=0.11341 b=0.4309 d=0.3738 e=1.9963  mu_p=6e+00 tests stepped 100%  [123.5 min]
+epoch  41 (Part B): L_eq 1.02e-06  L_data 0.14824  avg-HTC MAE 10.80 %  a=0.11521 b=0.4372 d=0.3868 e=2.0300  mu_p=3e+00 tests stepped 100%  [126.1 min]
+epoch  42 (Part B): L_eq 9.96e-07  L_data 0.14765  avg-HTC MAE 10.74 %  a=0.11457 b=0.4406 d=0.3922 e=2.0435  mu_p=6e+00 tests stepped 100%  [129.2 min]
+epoch  43 (Part B): L_eq 9.88e-07  L_data 0.14636  avg-HTC MAE 10.59 %  a=0.11567 b=0.4456 d=0.4044 e=2.0723  mu_p=3e+00 tests stepped 100%  [131.7 min]
+epoch  44 (Part B): L_eq 9.72e-07  L_data 0.14583  avg-HTC MAE 10.53 %  a=0.11483 b=0.4485 d=0.4093 e=2.0837  mu_p=6e+00 tests stepped 100%  [135.1 min]
+epoch  45 (Part B): L_eq 9.64e-07  L_data 0.14469  avg-HTC MAE 10.40 %  a=0.11527 b=0.4525 d=0.4205 e=2.1080  mu_p=3e+00 tests stepped 100%  [137.8 min]
+epoch  46 (Part B): L_eq 1.18e-06  L_data 0.14293  avg-HTC MAE 10.19 %  a=0.11134 b=0.4621 d=0.4385 e=2.1459  mu_p=2e+00 tests stepped 100%  [140.4 min]
+epoch  47 (Part B): L_eq 1.43e-06  L_data 0.14059  avg-HTC MAE 9.92 %  a=0.09752 b=0.4822 d=0.4636 e=2.1965  mu_p=8e-01 tests stepped 100%  [143.1 min]
+epoch  48 (Part B): L_eq 1.34e-06  L_data 0.13820  avg-HTC MAE 9.65 %  a=0.073471 b=0.5168 d=0.4932 e=2.2545  mu_p=4e-01 tests stepped 100%  [145.8 min]
+epoch  49 (Part B): L_eq 1.38e-06  L_data 0.13604  avg-HTC MAE 9.43 %  a=0.047227 b=0.5681 d=0.5241 e=2.3190  mu_p=2e-01 tests stepped 100%  [148.6 min]
+epoch  50 (Part B): L_eq 1.24e-06  L_data 0.13549  avg-HTC MAE 9.40 %  a=0.040801 b=0.5854 d=0.5318 e=2.3376  mu_p=4e-01 tests stepped 100%  [151.8 min]
+epoch  51 (Part B): L_eq 1.03e-06  L_data 0.13435  avg-HTC MAE 9.30 %  a=0.029582 b=0.6223 d=0.5522 e=2.3807  mu_p=2e-01 tests stepped 100%  [154.5 min]
+epoch  52 (Part B): L_eq 1.22e-06  L_data 0.13320  avg-HTC MAE 9.22 %  a=0.018533 b=0.6786 d=0.5741 e=2.4378  mu_p=1e-01 tests stepped 100%  [157.3 min]
+epoch  53 (Part B): L_eq 1.14e-06  L_data 0.13291  avg-HTC MAE 9.20 %  a=0.016028 b=0.6968 d=0.5795 e=2.4551  mu_p=2e-01 tests stepped 100%  [160.6 min]
+epoch  54 (Part B): L_eq 1.03e-06  L_data 0.13230  avg-HTC MAE 9.17 %  a=0.011201 b=0.7409 d=0.5939 e=2.4974  mu_p=1e-01 tests stepped 100%  [163.3 min]
+epoch  55 (Part B): L_eq 1.00e-06  L_data 0.13214  avg-HTC MAE 9.16 %  a=0.009994 b=0.7555 d=0.5977 e=2.5110  mu_p=2e-01 tests stepped 100%  [166.8 min]
+epoch  56 (Part B): L_eq 9.76e-07  L_data 0.13179  avg-HTC MAE 9.15 %  a=0.0075426 b=0.7910 d=0.6075 e=2.5439  mu_p=1e-01 tests stepped 100%  [169.6 min]
+epoch  57 (Part B): L_eq 1.02e-06  L_data 0.13143  avg-HTC MAE 9.15 %  a=0.0052462 b=0.8381 d=0.6186 e=2.5867  mu_p=5e-02 tests stepped 100%  [172.3 min]
+epoch  58 (Part B): L_eq 1.03e-06  L_data 0.13116  avg-HTC MAE 9.16 %  a=0.0035779 b=0.8884 d=0.6295 e=2.6319  mu_p=3e-02 tests stepped 100%  [174.9 min]
+epoch  59 (Part B): L_eq 9.93e-07  L_data 0.13102  avg-HTC MAE 9.17 %  a=0.0025665 b=0.9319 d=0.6386 e=2.6702  mu_p=1e-02 tests stepped 100%  [177.4 min]
+epoch  60 (Part B): L_eq 9.65e-07  L_data 0.13095  avg-HTC MAE 9.18 %  a=0.0020085 b=0.9635 d=0.6451 e=2.6970  mu_p=6e-03 tests stepped 100%  [180.0 min]
+epoch  61 (Part B): L_eq 9.52e-07  L_data 0.13093  avg-HTC MAE 9.19 %  a=0.0017029 b=0.9843 d=0.6493 e=2.7136  mu_p=3e-03 tests stepped 99%  [182.6 min]
+epoch  62 (Part B): L_eq 9.47e-07  L_data 0.13093  avg-HTC MAE 9.19 %  a=0.0015357 b=0.9969 d=0.6518 e=2.7229  mu_p=2e-03 tests stepped 100%  [185.1 min]
+epoch  63 (Part B): L_eq 9.46e-07  L_data 0.13092  avg-HTC MAE 9.19 %  a=0.0014404 b=1.0043 d=0.6534 e=2.7277  mu_p=8e-04 tests stepped 99%  [187.7 min]
+epoch  64 (Part B): L_eq 9.45e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0013825 b=1.0088 d=0.6544 e=2.7301  mu_p=4e-04 tests stepped 99%  [190.3 min]
+epoch  65 (Part B): L_eq 9.44e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.001345 b=1.0116 d=0.6551 e=2.7314  mu_p=2e-04 tests stepped 99%  [192.9 min]
+epoch  66 (Part B): L_eq 9.44e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0013195 b=1.0135 d=0.6556 e=2.7321  mu_p=1e-04 tests stepped 99%  [195.4 min]
+epoch  67 (Part B): L_eq 9.43e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0013014 b=1.0148 d=0.6559 e=2.7325  mu_p=5e-05 tests stepped 99%  [198.1 min]
+epoch  68 (Part B): L_eq 9.43e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0012881 b=1.0157 d=0.6562 e=2.7328  mu_p=2e-05 tests stepped 99%  [200.8 min]
+epoch  69 (Part B): L_eq 9.42e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0012782 b=1.0164 d=0.6564 e=2.7330  mu_p=1e-05 tests stepped 99%  [203.3 min]
+epoch  70 (Part B): L_eq 9.42e-07  L_data 0.13092  avg-HTC MAE 9.20 %  a=0.0012707 b=1.0169 d=0.6566 e=2.7331  mu_p=6e-06 tests stepped 99%  [205.9 min]
+epoch  71 (Part B): L_eq 9.39e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012641 b=1.0174 d=0.6568 e=2.7333  mu_p=3e-06 tests stepped 99%  [208.4 min]
+epoch  72 (Part B): L_eq 9.38e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012588 b=1.0179 d=0.6569 e=2.7335  mu_p=2e-06 tests stepped 99%  [211.0 min]
+epoch  73 (Part B): L_eq 9.37e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012548 b=1.0181 d=0.6570 e=2.7337  mu_p=8e-07 tests stepped 99%  [213.4 min]
+epoch  74 (Part B): L_eq 9.36e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.001252 b=1.0183 d=0.6572 e=2.7336  mu_p=4e-07 tests stepped 99%  [215.9 min]
+device = cpu, threads = 1
+            tests   nodes
+Experiment               
+ISS           399  106872
+total: 399 tests, 106,872 nodes, local h_exp > 0 at 100.0 % of them
+initial a, b, d, e (Shah & London): a = 0.079, b = -0.2500, d = 0.0000, e = 0.0000
+3,547 windows of 32 nodes or fewer (13 along the longest test)
+21 batches; network per window: 2 hidden tanh layers of width 16 (404 weights; 1,432,988 in all windows)
+epoch   0 (Part A): L_eq nan  L_data nan  avg-HTC MAE nan %
+Part A: 1 windows from random outputs; final loss median 0.0e+00, 90th percentile 0.0e+00, max 0.0e+00
+Part B resumed after epoch 74
+epoch  75 (Part B): L_eq 9.36e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012501 b=1.0182 d=0.6573 e=2.7333  mu_p=2e-07 tests stepped 99%  [218.8 min]
+epoch  76 (Part B): L_eq 9.35e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012483 b=1.0179 d=0.6576 e=2.7329  mu_p=1e-07 tests stepped 99%  [221.3 min]
+epoch  77 (Part B): L_eq 9.35e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012463 b=1.0177 d=0.6579 e=2.7324  mu_p=5e-08 tests stepped 99%  [223.8 min]
+epoch  78 (Part B): L_eq 9.35e-07  L_data 0.13091  avg-HTC MAE 9.20 %  a=0.0012447 b=1.0174 d=0.6581 e=2.7319  mu_p=2e-08 tests stepped 99%  [226.3 min]
+epoch  79 (Part B): L_eq 9.36e-07  L_data 0.13087  avg-HTC MAE 9.20 %  a=0.0012431 b=1.0173 d=0.6582 e=2.7317  mu_p=1e-08 tests stepped 100%  [228.9 min]
+epoch  80 (Part B): L_eq 9.33e-07  L_data 0.13088  avg-HTC MAE 9.19 %  a=0.0012411 b=1.0174 d=0.6583 e=2.7316  mu_p=6e-09 tests stepped 100%  [231.3 min]
+epoch  81 (Part B): L_eq 9.32e-07  L_data 0.13088  avg-HTC MAE 9.19 %  a=0.0012383 b=1.0176 d=0.6585 e=2.7318  mu_p=3e-09 tests stepped 99%  [233.9 min]
+epoch  82 (Part B): L_eq 9.31e-07  L_data 0.13088  avg-HTC MAE 9.19 %  a=0.001236 b=1.0177 d=0.6586 e=2.7318  mu_p=1e-09 tests stepped 99%  [236.5 min]
+epoch  83 (Part B): L_eq 9.32e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012334 b=1.0177 d=0.6588 e=2.7318  mu_p=7e-10 tests stepped 100%  [239.0 min]
+epoch  84 (Part B): L_eq 9.32e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012303 b=1.0179 d=0.6590 e=2.7318  mu_p=4e-10 tests stepped 100%  [241.6 min]
+epoch  85 (Part B): L_eq 9.32e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012305 b=1.0179 d=0.6590 e=2.7319  mu_p=2e-10 tests stepped 100%  [244.1 min]
+epoch  86 (Part B): L_eq 9.32e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012292 b=1.0180 d=0.6590 e=2.7320  mu_p=9e-11 tests stepped 100%  [246.7 min]
+epoch  87 (Part B): L_eq 9.32e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012279 b=1.0181 d=0.6591 e=2.7321  mu_p=5e-11 tests stepped 99%  [249.3 min]
+epoch  88 (Part B): L_eq 9.30e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012275 b=1.0182 d=0.6591 e=2.7322  mu_p=2e-11 tests stepped 100%  [251.8 min]
+epoch  89 (Part B): L_eq 9.30e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012274 b=1.0182 d=0.6591 e=2.7322  mu_p=1e-11 tests stepped 100%  [254.3 min]
+epoch  90 (Part B): L_eq 9.30e-07  L_data 0.13086  avg-HTC MAE 9.19 %  a=0.0012273 b=1.0182 d=0.6591 e=2.7322  mu_p=6e-12 tests stepped 100%  [257.0 min]
+epoch  91 (Part B): L_eq 9.27e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012268 b=1.0183 d=0.6591 e=2.7323  mu_p=3e-12 tests stepped 100%  [259.7 min]
+epoch  92 (Part B): L_eq 9.27e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012266 b=1.0183 d=0.6591 e=2.7324  mu_p=1e-12 tests stepped 100%  [262.5 min]
+epoch  93 (Part B): L_eq 9.26e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012266 b=1.0184 d=0.6591 e=2.7325  mu_p=7e-13 tests stepped 100%  [265.1 min]
+epoch  94 (Part B): L_eq 9.25e-07  L_data 0.13087  avg-HTC MAE 9.19 %  a=0.0012267 b=1.0184 d=0.6591 e=2.7325  mu_p=4e-13 tests stepped 100%  [267.7 min]
+early stop at epoch 94: b, d, e and L_data unchanged over 15 epochs
+
+learned:  f_i = 0.00122667 Re_c^1.01842 Re_f^0.65909 beta^2.73254   (total training 267.7 min)
+DONE /tmp/claude-0/-home-claude/fc79d2ea-8379-5a0d-b2cb-dd54e68bdd96/scratchpad/cm/cv/pinn_fold2.pkl: a=0.00122667 b=1.0184 d=0.6591 e=2.7325  (51.9 min)

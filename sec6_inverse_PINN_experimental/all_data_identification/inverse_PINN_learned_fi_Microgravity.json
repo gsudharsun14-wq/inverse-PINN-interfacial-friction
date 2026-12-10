@@ -1,0 +1,13 @@
+{
+  "a": 0.0007636933692523165,
+  "b": 1.0293996733942334,
+  "d": 0.7074715507903042,
+  "e": 2.7322005959591293,
+  "form": "f_i = a Re_c^b Re_f^d beta^e; Re_c = rho_g (u_g - u_i)(D - 2 delta)/mu_g, Re_f = 4 m_f/(pi D mu_f), beta = Gamma_fg/(pi (D - 2 delta) rho_g (u_g - u_i))",
+  "start": "Shah & London f_i = 0.079 Re_c^-0.25 (a = 0.079, b = -0.25, d = e = 0); network outputs random at epoch 0",
+  "PINN_avg_HTC_MAE_percent_last_epoch": 9.520180865880999,
+  "final_equation_loss": 2.2820701750994176e-06,
+  "final_HTC_data_loss": 0.13724918606303219,
+  "epochs_part_A": 13,
+  "epochs_part_B": 173
+}
